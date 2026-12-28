@@ -1,0 +1,47 @@
+{
+  "enabled": {
+    "description": "启用自动群打卡",
+    "type": "bool",
+    "default": true
+  },
+  "groups": {
+    "description": "要打卡的群号列表",
+    "hint": "点「添加」填 QQ 群号（纯数字），可添加多个群",
+    "type": "list",
+    "default": []
+  },
+  "sign_time": {
+    "description": "每天打卡时间",
+    "hint": "24 小时制 HH:MM，例如 00:00",
+    "type": "string",
+    "default": "00:00"
+  },
+  "retry_count": {
+    "description": "失败重试次数",
+    "hint": "打卡失败后重试几次（不含第一次）",
+    "type": "int",
+    "default": 3
+  },
+  "retry_interval": {
+    "description": "重试间隔（秒）",
+    "type": "int",
+    "default": 30
+  },
+  "notify_success": {
+    "description": "成功后群里通知",
+    "type": "bool",
+    "default": true
+  },
+  "notify_template": {
+    "description": "成功通知文案",
+    "hint": "可用占位符：{date}（今天日期）",
+    "type": "string",
+    "default": "✅ 今日群打卡完成（{date}）"
+  },
+  "catch_up": {
+    "description": "启动时补打卡",
+    "hint": "机器人启动时如果今天还没打卡、且已过打卡时间，立即补打一次",
+    "type": "bool",
+    "default": false
+  }
+}

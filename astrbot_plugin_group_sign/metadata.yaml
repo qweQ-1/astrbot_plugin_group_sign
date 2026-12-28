@@ -1,0 +1,7 @@
+name: astrbot_plugin_group_sign
+display_name: 群打卡
+desc: 每天定时在指定 QQ 群自动群打卡（群签到），失败自动重试，成功后群里通知
+short_desc: 每天定时自动群打卡
+version: v1.0.0
+author: huzhi
+repo: https://github.com/OpenMinis/astrbot_plugin_group_sign
